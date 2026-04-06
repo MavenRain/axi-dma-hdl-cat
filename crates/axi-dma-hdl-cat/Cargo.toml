@@ -1,0 +1,28 @@
+[package]
+name = "axi-dma-hdl-cat"
+description = "AXI4-Lite bus bridge and DMA engine in hdl-cat with comp-cat-rs categorical composition"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+comp-cat-rs.workspace = true
+hdl-cat.workspace = true
+hdl-cat-error.workspace = true
+hdl-cat-bits.workspace = true
+hdl-cat-kind.workspace = true
+hdl-cat-signal.workspace = true
+hdl-cat-ir.workspace = true
+hdl-cat-circuit.workspace = true
+hdl-cat-sync.workspace = true
+hdl-cat-sim.workspace = true
+hdl-cat-verilog.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+
+[lints]
+workspace = true
